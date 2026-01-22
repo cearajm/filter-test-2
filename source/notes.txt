@@ -1,0 +1,8 @@
+
+ceara -- cmahinay
+
+I didn't have any major challenges during development, aside from the typical learning curve of a new language. 
+Though, a couple of things:
+- I don't know why scaling the text below zero inverts the text, then starts increasing the scale from there instead.
+- Drawing text vs sprites vs images was confusing, but I figured it out for the most part.
+- My vscode would sometimes give a syntax error that didn't seem to exist, but closing and reopening would fix it, dunno why.

@@ -1,6 +1,6 @@
-name=Game
-author=
-description=
-bundleID=
+name=hello-world
+author=ceara
+description=the grand playdate adventure -- ep01: origins
+bundleID=com.ceara.hello-world
 version=1.0.0
 buildNumber=1
